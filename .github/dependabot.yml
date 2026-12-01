@@ -11,6 +11,8 @@ updates:
     groups:
       dev-dependencies:
         dependency-type: development
+        # Les majeures arrivent chacune dans leur PR : une seule cassante ne bloque plus les correctifs du groupe.
+        update-types: ["minor", "patch"]
     # @types/node reste aligné sur le runtime : il suit la version majeure de Node choisie volontairement.
     ignore:
       - dependency-name: "@types/node"
