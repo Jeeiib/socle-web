@@ -26,8 +26,8 @@
     "@types/react-dom": "^19",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9",
-    "eslint-config-next": "16.5.0",
-    "prettier": "^3.10.2",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.10.3",
     "typescript": "^6",
     "vitest": "^5.1.2"
   },
